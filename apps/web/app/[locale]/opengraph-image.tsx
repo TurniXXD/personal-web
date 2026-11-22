@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { createSocialImage, socialImageSize } from "@/lib/site/social-image";
 
-export const alt = "Jakub Vantuch — Digital Solutions Consultant";
+export const alt =
+  "Jakub Vantuch — AI Product Builder · Business & Technology Consultant · Founder";
 export const size = socialImageSize;
 export const contentType = "image/png";
 

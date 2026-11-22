@@ -11,17 +11,6 @@
     #202848;
   color: #fff;
 }
-.automation-page-hero::before {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-image:
-    linear-gradient(rgba(184, 194, 255, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(184, 194, 255, 0.055) 1px, transparent 1px);
-  background-size: 5rem 5rem;
-  content: "";
-  pointer-events: none;
-}
 
 /* Automation landing page and shared service hero layouts. */
 .automation-page-hero__grid {
@@ -216,18 +205,6 @@
       transparent 31%
     ),
     linear-gradient(115deg, #fff 0%, #f8f9ff 57%, #f3f5ff 100%);
-}
-.service-hero::before {
-  position: absolute;
-  inset: 0;
-  content: "";
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(127, 139, 220, 0.1) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(127, 139, 220, 0.1) 1px, transparent 1px);
-  background-size: 4.3rem 4.3rem;
-  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.12), #000 92%);
-  opacity: 0.62;
 }
 .service-hero__grid {
   position: relative;

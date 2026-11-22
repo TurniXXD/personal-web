@@ -89,24 +89,3 @@
   position: relative;
   z-index: 1;
 }
-.automation-section::before,
-.work-section::before,
-.about-section::before,
-.contact-section::before {
-  position: absolute;
-  inset: 0;
-  content: "";
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(95, 108, 255, 0.1) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(95, 108, 255, 0.1) 1px, transparent 1px);
-  background-size: 4.5rem 4.5rem;
-  mask-image: linear-gradient(
-    90deg,
-    #000,
-    transparent 40%,
-    transparent 60%,
-    #000
-  );
-  opacity: 0.65;
-}

@@ -84,18 +84,6 @@ export async function createSocialImage(locale: Locale) {
         width: "100%",
       }}
     >
-      {/* Faint grid, echoing the site's technical background. */}
-      <div
-        style={{
-          backgroundImage:
-            "linear-gradient(rgba(79, 93, 224, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(79, 93, 224, 0.07) 1px, transparent 1px)",
-          backgroundSize: "48px 48px",
-          display: "flex",
-          inset: 0,
-          position: "absolute",
-        }}
-      />
-
       <div
         style={{
           display: "flex",

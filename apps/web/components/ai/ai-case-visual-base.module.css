@@ -21,17 +21,6 @@
   color: #1f2749;
   box-shadow: 0 24px 60px rgba(7, 12, 38, 0.22);
 }
-.ai-case-visual::before {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(89, 104, 184, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(89, 104, 184, 0.055) 1px, transparent 1px);
-  background-size: 3rem 3rem;
-  content: "";
-  mask-image: linear-gradient(to bottom, #000, transparent 70%);
-}
 .ai-case-visual > * {
   position: relative;
   z-index: 1;

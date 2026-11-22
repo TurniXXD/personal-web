@@ -2,7 +2,8 @@ import type { SiteCopy } from "@/lib/site/content";
 
 export default {
   meta: {
-    title: "Jakub Vantuch | Digital Solutions Consultant",
+    title:
+      "Jakub Vantuch | AI Product Builder · Business & Technology Consultant · Founder",
     description:
       "Navrhuji webové aplikace, automatizace a AI řešení, která firmám šetří čas a zjednodušují každodenní práci.",
   },
@@ -186,7 +187,7 @@ export default {
     ctaText: "Napište mi, co potřebujete vyřešit. Společně probereme možnosti.",
   },
   footer: {
-    line: "Digital Solutions Consultant",
+    line: "AI Product Builder · Business & Technology Consultant · Founder",
     community: "Komunita a sociální sítě",
     referral: "Doporučit klienta",
     privacy: "Zpracování osobních údajů",

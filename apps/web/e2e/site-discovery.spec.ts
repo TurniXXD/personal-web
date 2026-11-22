@@ -29,7 +29,12 @@ test("compact footer keeps core destinations and referrals understated", async (
   await expect(footerEmail).toHaveText("hello@vantuch.dev");
   await expect(footerEmail).toHaveCSS("color", "rgb(255, 255, 255)");
   await expect(
-    footer.getByText("Digital Solutions Consultant", { exact: true }),
+    footer.getByText(
+      "AI Product Builder · Business & Technology Consultant · Founder",
+      {
+        exact: true,
+      },
+    ),
   ).toBeVisible();
   await expect(
     footer.getByText(/Weby, automatizace, systémy a praktická AI pro firmy/),

@@ -51,7 +51,8 @@ export const createHomeStructuredData = ({
       "@id": PERSON_ID,
       name: "Jakub Vantuch",
       url: SITE_URL,
-      jobTitle: "Digital Solutions Consultant",
+      jobTitle:
+        "AI Product Builder · Business & Technology Consultant · Founder",
       knowsAbout: [
         "Web Development",
         "Business Process Automation",

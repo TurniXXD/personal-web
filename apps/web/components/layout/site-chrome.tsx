@@ -94,16 +94,16 @@ export function SiteHeader({ locale, path = "" }: SiteHeaderProps) {
     <ScrollAwareHeader>
       <div className="site-container site-header__inner flex min-h-[5.6rem] items-center justify-between gap-8">
         <a
-          className="site-logo inline-flex shrink-0 items-center gap-[0.72rem] text-base font-extrabold tracking-[-0.04em]"
+          className="site-logo inline-flex min-w-0 items-center gap-[0.72rem] text-base font-extrabold tracking-[-0.04em]"
           href={localizedPath(locale)}
           aria-label={`${chrome("brandName")} — ${chrome("brandRole")}`}
         >
-          <span className="site-logo__copy grid gap-[0.16rem]">
+          <span className="site-logo__copy grid max-w-52 min-w-0 gap-[0.16rem]">
             <span className="site-logo__name leading-none">
               {chrome("brandName")}
               <span className="site-logo__dot text-primary">.</span>
             </span>
-            <span className="site-logo__subtitle text-[0.59rem] leading-[1.2] font-semibold tracking-[0.015em] text-[#56617f]">
+            <span className="site-logo__subtitle text-[0.59rem] leading-[1.2] font-semibold tracking-[0.015em] text-balance text-[#56617f]">
               {chrome("brandRole")}
             </span>
           </span>

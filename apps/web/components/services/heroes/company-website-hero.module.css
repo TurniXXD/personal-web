@@ -93,10 +93,7 @@
   overflow: hidden;
   min-height: 22rem;
   padding: 1rem;
-  background:
-    linear-gradient(rgba(79, 93, 224, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(79, 93, 224, 0.035) 1px, transparent 1px), #fff;
-  background-size: 2.5rem 2.5rem;
+  background: #fff;
 }
 
 .websitePage::after {

@@ -2,7 +2,8 @@ import type { SiteCopy } from "@/lib/site/content";
 
 export default {
   meta: {
-    title: "Jakub Vantuch | Digital Solutions Consultant",
+    title:
+      "Jakub Vantuch | AI Product Builder · Business & Technology Consultant · Founder",
     description:
       "I design web applications, automation, and AI solutions that save businesses time and simplify everyday work.",
   },
@@ -189,7 +190,7 @@ export default {
       "Tell me what you need to solve, and we’ll talk through the options.",
   },
   footer: {
-    line: "Digital Solutions Consultant",
+    line: "AI Product Builder · Business & Technology Consultant · Founder",
     community: "Community and social media",
     referral: "Refer a client",
     privacy: "Privacy notice",
