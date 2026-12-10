@@ -12,18 +12,18 @@
     "test:e2e:headed": "playwright test --headed"
   },
   "dependencies": {
-    "@fontsource-variable/sora": "5.3.0",
-    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource-variable/sora": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
     "@react-three/fiber": "^9.8.2",
     "@vantuch/ui": "workspace:*",
     "classnames": "^2.5.1",
     "lucide-react": "^0.575.0",
-    "next": "16.4.6",
-    "next-intl": "^4.9.0",
+    "next": "16.5.1",
+    "next-intl": "^4.16.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "resend": "^6.37.0",
-    "sass": "^1.107.1",
+    "resend": "^6.42.0",
+    "sass": "^1.108.2",
     "sonner": "^2.0.7",
     "three": "^0.187.0"
   }
