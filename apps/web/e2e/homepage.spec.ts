@@ -6,7 +6,7 @@ test("Czech homepage presents the offer and contact", async ({ page }) => {
 
   await expect(page.locator("html")).toHaveAttribute("lang", "cs");
   await expect(page).toHaveTitle(
-    "Jakub Vantuch | AI Product Builder · Business & Technology Consultant · Founder",
+    "Jakub Vantuch | AI Product Builder · Sales Consultant · Founder",
   );
   await expect(page.locator('meta[name="description"]')).toHaveAttribute(
     "content",
@@ -133,7 +133,7 @@ test("Czech homepage presents the offer and contact", async ({ page }) => {
     "pre-line",
   );
   await expect(page.locator("#about")).not.toContainText(
-    "AI Product Builder · Business & Technology Consultant · Founder",
+    "AI Product Builder · Sales Consultant · Founder",
   );
   await expect(page.locator("#about figcaption")).toHaveCount(0);
   await expect(page.locator("#blog")).toHaveCount(0);

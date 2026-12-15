@@ -2,8 +2,7 @@ import type { SiteCopy } from "@/lib/site/content";
 
 export default {
   meta: {
-    title:
-      "Jakub Vantuch | AI Product Builder · Business & Technology Consultant · Founder",
+    title: "Jakub Vantuch | AI Product Builder · Sales Consultant · Founder",
     description:
       "I design web applications, automation, and AI solutions that save businesses time and simplify everyday work.",
   },
