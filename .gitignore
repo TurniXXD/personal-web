@@ -39,3 +39,6 @@ test-results/
 
 # Local agent settings
 .claude/settings.local.json
+
+# Local Graphify code map (docs/runbooks/graphify.md); regenerate, never commit
+graphify-out/
