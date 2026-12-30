@@ -38,6 +38,10 @@ jobs:
         uses: pnpm/action-setup@v6
         with:
           version: 11.6.0
+          # The default ~/setup-pnpm persists on the self-hosted runner and is
+          # removed and recreated on every run; stale or shared state there
+          # made that rm fail with ENOTEMPTY. RUNNER_TEMP is fresh per job.
+          dest: ${{ runner.temp }}/setup-pnpm
 
       # RUNNER_TEMP is emptied at the start and end of every job, so the store
       # stays isolated per run. The path must stay stable: setup-node hashes
