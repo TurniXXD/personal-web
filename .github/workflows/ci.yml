@@ -39,8 +39,11 @@ jobs:
         with:
           version: 11.6.0
 
+      # RUNNER_TEMP is emptied at the start and end of every job, so the store
+      # stays isolated per run. The path must stay stable: setup-node hashes
+      # the cache path into the cache version, and a per-run path never hits.
       - name: Isolate pnpm store for this run
-        run: echo "PNPM_CONFIG_STORE_DIR=$RUNNER_TEMP/pnpm-store-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_ENV"
+        run: echo "PNPM_CONFIG_STORE_DIR=$RUNNER_TEMP/pnpm-store" >> "$GITHUB_ENV"
 
       - name: Set up Node
         uses: actions/setup-node@v7
